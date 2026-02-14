@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday 💜</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css.css">
+</head>
+<body>
+
+<!-- Background effects -->
+<div id="bg-effects">
+  <span class="butterfly">🦋</span>
+  <span class="butterfly delay1">🦋</span>
+  <span class="butterfly delay2">🦋</span>
+  <span class="sparkle">✨</span>
+  <span class="sparkle delay1">✨</span>
+</div>
+
+<audio id="bgMusic" autoplay loop>
+  <source src="Ella.mp3" type="audio/mpeg">
+</audio>
+
+<main id="app">
+
+<!-- HOME -->
+<section class="screen active" id="home">
+  <h1 id="typing" class="hi"></h1>
+  <h2 class="birthday">Happy Birthday!</h2>
+  <p class="question">Do you want to see your little birthday gifts?</p>
+  <div class="btn-row">
+    <button data-go="menu">Yes please 💖</button>
+    <button data-go="no">No thanks 💔</button>
+  </div>
+</section>
+
+<!-- NO THANKS -->
+<section class="screen" id="no">
+  <div class="broken-hearts">🤍💔 🤍💔 🤍💔 🤍💔 🤍💔</div>
+  <p class="big-text">Promise you will love it</p>
+  <button class="back" data-go="home">← Try again</button>
+</section>
+
+<!-- MENU -->
+<section class="screen" id="menu">
+  <h2 class="big-text">Choose your gifts 💝</h2>
+  <div class="menu">
+    <button data-go="jar">🫙 Love Jar</button>
+    <button data-go="song">🎵 Love Song</button>
+    <button data-go="message">💌 Message</button>
+  </div>
+  <button class="back" data-go="home">← Back</button>
+</section>
+
+<!-- LOVE JAR -->
+<section class="screen" id="jar">
+  <button class="back" data-go="menu">← Back</button>
+
+  <h2 class="love-reasons-title">Reasons Why I Love You 💜</h2>
+
+  <div class="jar-layout">
+    <div id="loveReasonsLeft" class="love-reason hidden">
+      You make me feel safe and loved<br><br><br>You're naughty, full of attitude and irresistible
+    </div>
+
+    <div id="loveJar" class="love-jar">🫙💖</div>
+
+    <div id="loveReasonsRight" class="love-reason hidden">
+      You are my happiness every day<br><br><br>You make life exciting
+    </div>
+  </div>
+
+  <div id="hearts"></div>
+</section>
+
+<!-- SONG -->
+<section class="screen" id="song">
+  <h2 class="big-text">Favorite Love Song 💜</h2>
+  <div class="video-frame">
+    <span class="heart tl">💖</span>
+    <span class="heart tr">💖</span>
+    <span class="heart bl">💖</span>
+    <span class="heart br">💖</span>
+    <video id="loveVideo" controls playsinline>
+      <source src="Element.mp4" type="video/mp4">
+    </video>
+  </div>
+  <button class="back" data-go="menu">← Back</button>
+</section>
+
+<!-- MESSAGE -->
+<section class="screen" id="message">
+  <h2 class="big-text">Birthday Message 🎉</h2>
+  <div class="card">
+    Happy Birthday my love 💖<br><br>
+    Happy Birthday to the girl who knows exactly how to misbehave and still look innocent doing it 😏🎂
+    You’re the reason my days feel shorter and my nights feel way too interesting.
+    One smile from you and suddenly I’m distracted, confused, and completely yours.
+    You have this dangerous talent of being cute and irresistible at the same time.
+    I love how you tease me with just a look, like you know exactly what you’re doing 😈
+    Your laugh pulls me in, but your closeness? Yeah… that’s my weakness.
+    You turn normal moments into “I’ll remember this forever” moments.
+    Being with you feels like sneaking out past curfew and not caring about the consequences.
+    You’re my favorite notification, my favorite distraction, my favorite problem 😌
+    I still don’t understand how you manage to steal my attention without even trying.
+    Today you’re allowed to be spoiled, admired, and slightly naughty—birthday rules 😉
+    Thank you for choosing me, teasing me, and driving me crazy in the best way.
+    You’re sweeter than cake, hotter than candles, and way more addictive 😏
+    Happy Birthday, my girl… let me remind you why I’m lucky to call you mine 💋🔥<br>
+    After all the times I said no, pushed you away, and tested your patience, you still didn't give up.
+    You took every rejection, stayed strong, never disappointed, and somehow ended up right here with me.
+    I honestly still don't understand how you did it. You really have dangerous persistence🫤
+  </div>
+  <button class="back" data-go="menu">← Back</button>
+</section>
+
+</main>
+<script src="script.js.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,83 @@
+@charset "utf-8";
+/* Reset */
+*{margin:0;padding:0;box-sizing:border-box}
+
+/* Body */
+body{
+  font-family:Poppins,sans-serif;
+  background:linear-gradient(135deg,#3b0a57,#0b1c3d);
+  color:white;
+  height:100vh;
+  overflow:hidden;
+}
+
+/* Background effects */
+#bg-effects{
+  position:fixed; inset:0; z-index:1; pointer-events:none;
+}
+.butterfly,.sparkle{position:absolute;animation:float 14s linear infinite}
+.butterfly{font-size:30px}
+.sparkle{font-size:18px}
+.delay1{animation-delay:5s}
+.delay2{animation-delay:9s}
+@keyframes float{from{transform:translateY(110vh)}to{transform:translateY(-10vh)}}
+
+/* App */
+#app{position:relative; z-index:10; height:100vh}
+
+/* Screens */
+.screen{display:none;height:100vh;padding:30px;text-align:center}
+.screen.active{display:flex;flex-direction:column;justify-content:center}
+
+/* Typing & headings */
+.hi{font-family:'Great Vibes',cursive;font-size:86px;transform:rotate(-6deg);}
+.birthday{font-size:46px;margin:20px 0}
+.question{font-size:26px;margin-bottom:40px}
+.big-text{font-size:34px;margin-bottom:30px}
+
+/* Buttons */
+.btn-row button,.menu button,button.back{
+  padding:18px 34px;font-size:22px;border:none;border-radius:30px;margin:12px;cursor:pointer;
+}
+.back{position:fixed;bottom:20px;left:20px; z-index:20;}
+
+/* Broken hearts */
+.broken-hearts{font-size:36px;margin-bottom:30px}
+
+/* Love Jar */
+.jar-layout {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  width:100%;
+  padding:20px;
+}
+
+.love-jar { font-size:120px; cursor:pointer; z-index:15; }
+
+.love-reason { width:35%; font-size:22px; color:white; }
+.love-reason.left { text-align:left; }
+.love-reason.right { text-align:right; }
+
+.hidden { display:none; }
+
+#hearts span { position:absolute; font-size:30px; animation:pop 2s forwards; }
+@keyframes pop{ to{transform:translateY(-120px);opacity:0} }
+
+/* Video frame hearts */
+.video-frame{position:relative;width:90%;max-width:420px;margin:auto}
+.video-frame video{width:100%;border-radius:20px}
+.heart{position:absolute;font-size:26px}
+.tl{top:-12px;left:-12px}
+.tr{top:-12px;right:-12px}
+.bl{bottom:-12px;left:-12px}
+.br{bottom:-12px;right:-12px}
+
+/* Message card */
+.card{border:3px solid #ff4d88;padding:20px;border-radius:20px;font-size:20px}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .jar-layout { flex-direction:column; gap:15px; }
+  .love-reason { width:100%; text-align:center; }
+}
